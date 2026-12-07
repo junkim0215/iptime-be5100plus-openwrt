@@ -118,6 +118,7 @@ cp be5100plus-preview.config .config && make defconfig && make -j$(nproc)
 
 - [ipTIME BE5100M](https://github.com/junkim0215/iptime-be5100m-openwrt) (Airoha AN7563)
 - [ipTIME BE3600plus](https://github.com/junkim0215/iptime-be3600plus-openwrt) (Airoha AN7563)
+- [ipTIME BE7200M / BE7208M](https://github.com/junkim0215/iptime-be7200m-openwrt) (MediaTek MT7988D)
 
 ## 크레딧
 
